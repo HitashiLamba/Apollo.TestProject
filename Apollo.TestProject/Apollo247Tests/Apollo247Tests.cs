@@ -142,7 +142,7 @@ namespace Apollo247.TestProject.Apollo247Tests
             CartPage cartPage = new CartPage(driver);
             test.Log(Status.Info, "Adding New address.");
             cartPage.CheckOut();
-            test.Log(Status.Pass, "Checkout process completed.");
+            test.Log(Status.Pass, "Checkout process completeddddd.");
 
 
         }
